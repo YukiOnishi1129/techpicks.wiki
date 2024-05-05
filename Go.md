@@ -9,4 +9,14 @@ https://zenn.dev/ring_belle/articles/go-basic-install#hello.go%E3%82%92%E3%83%93
 
 ````
 docker build -t [イメージ名] -f [ファイル名] .
+
+docker build -t migrate-seed:latest -f Dockerfile.migrate-seed .
+````
+
+- 実行
+
+````
+docker run [image名]
+
+docker run migrate-seed 
 ````
