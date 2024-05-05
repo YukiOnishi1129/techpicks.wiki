@@ -5,7 +5,8 @@ https://zenn.dev/ring_belle/articles/go-basic-install#hello.go%E3%82%92%E3%83%93
 
 ## docker
 
+- image作成 (docker build)
 
 ````
-docker build -t [イメージ名:タグ] -f docker/Dockerfile .
+docker build -t [イメージ名] -f [ファイル名] .
 ````
