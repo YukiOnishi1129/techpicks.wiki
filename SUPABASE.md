@@ -40,3 +40,9 @@ supabase link --project-ref <projectId>
 # リモートにpush
 supabase db push
 ```
+
+
+## 本番環境でSNS認証を設定する方法
+
+ここでリダイレクトURLを指定する
+- https://supabase.com/dashboard/project/[projectid]/auth/url-configuration
