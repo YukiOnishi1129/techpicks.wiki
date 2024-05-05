@@ -8,4 +8,7 @@
 # https://supabase.com/dashboard/project/{projectId}
 
 supabase link --project-ref <projectId>
+
+# リモートにpush
+supabase db push
 ```
