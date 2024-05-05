@@ -11,6 +11,12 @@ https://zenn.dev/ring_belle/articles/go-basic-install#hello.go%E3%82%92%E3%83%93
 docker build -t [イメージ名] -f [ファイル名] .
 
 docker build -t migrate-seed:latest -f Dockerfile.migrate-seed .
+
+docker build -t trend-article-crawler:latest -f Dockerfile.trend-article-crawler .
+
+docker build -t article-company-crawler:latest -f Dockerfile.article-company-crawler .
+
+docker build -t article-site-and-summary-crawler:latest -f Dockerfile.article-site-and-summary-crawler .
 ````
 
 - 実行
@@ -18,5 +24,11 @@ docker build -t migrate-seed:latest -f Dockerfile.migrate-seed .
 ````
 docker run [image名]
 
-docker run migrate-seed 
+docker run migrate-seed
+
+docker run trend-article-crawler
+
+docker run article-company-crawler
+
+docker run article-site-and-summary-crawler
 ````
