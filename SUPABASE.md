@@ -50,3 +50,10 @@ supabase db push
 ## supabase-js経由でtableを取得する際に、permissionでエラーになる場合
 
 https://zenn.dev/masa5714/articles/e675de708fb381
+
+## supabase authを本番環境で使う場合、必ずredirect urlを追記すること
+
+````
+こう書かないと、googleログイン後にhttps://picks-staging.vercel.app/auth/callbackに飛ばない
+https://picks-staging.vercel.app/**
+````
