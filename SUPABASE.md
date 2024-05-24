@@ -46,3 +46,7 @@ supabase db push
 
 ここでリダイレクトURLを指定する
 - https://supabase.com/dashboard/project/[projectid]/auth/url-configuration
+
+## supabase-js経由でtableを取得する際に、permissionでエラーになる場合
+
+https://zenn.dev/masa5714/articles/e675de708fb381
