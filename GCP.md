@@ -39,3 +39,7 @@ docker push asia-northeast1-docker.pkg.dev/geek-picks-staging/trend-article-craw
 - ジョブを作成で、コンテナイメージのURLをArtifact Registryにpushしたimageを指定する
 
 環境変数を指定して、作成したら終わり
+
+### Cloud Buildを用いてCloud Runにデプロイする
+権限設定が必要
+https://cloud.google.com/build/docs/deploying-builds/deploy-cloud-run?hl=ja
